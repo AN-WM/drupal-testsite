@@ -1,0 +1,27 @@
+/**
+ * @file
+ * Visual styles for buttons.
+ */
+.button {
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  background-color: var(--color--mw-white);
+  border: solid 1px var(--color--mw-blue);
+  border-radius: 5px;
+}
+
+.button,
+.image-button {
+  margin-right: 1em;
+  margin-left: 1em;
+}
+.button:first-child,
+.image-button:first-child {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+.service-button {
+  display: inline-flex;
+  margin: 2rem 1rem 1rem;
+}

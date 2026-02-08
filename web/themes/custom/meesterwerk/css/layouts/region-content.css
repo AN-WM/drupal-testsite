@@ -1,0 +1,23 @@
+.region-content {
+    text-align: center;
+}
+
+.block .field--name-field-subtitle {
+    color: var(--color--mw-gold);
+}
+
+.region-content .block {
+    padding: 1rem 10rem;
+}
+
+.block-system-main-block {
+    padding: 0 !important;
+}
+
+.block-system-main-block .node-padding {
+    padding: 3.5rem 10rem;
+}
+
+article.has-background {
+    color: var(--color--mw-white);
+}

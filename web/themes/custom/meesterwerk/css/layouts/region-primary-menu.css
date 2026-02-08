@@ -1,0 +1,30 @@
+/**
+ * @file
+ * Region primary menu default layout.
+ */
+
+.region-primary-menu .menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-top: solid 1px var(--color--mw-blue);
+    justify-content: space-evenly;
+    margin: 1rem 10rem;
+    padding: 1rem 0 0;      
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--color--mw-blue);
+}
+
+@media screen and (width >= 576px) {
+    .menu {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+
+        margin: 1rem 15rem;
+    }
+}

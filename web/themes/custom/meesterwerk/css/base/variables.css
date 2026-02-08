@@ -1,0 +1,44 @@
+/*
+  Global CSS custom properties.
+*/
+
+/* stylelint-disable */
+
+:root {
+  --font-sans: "Avenir Next", sans-serif;
+  --font-serif: "Adobe Song", serif;
+
+  /* Typography helpers. */
+  --font-size-base: 1rem;
+  --font-size-xxs: 0.75rem;
+  --font-size-xs: 0.8125rem;
+  --font-size-s: 0.875rem;
+  --font-size-l: 1.125rem;
+  --line-height-base: 1.6875rem;
+  --line-height-s: 1.125rem;
+
+  /* Layout helpers. */
+  --max-width: 84.375rem;
+  --max-bg-color: 98.125rem; /* Width to which the background color extends to. */
+  --sp: 1.125rem;
+  --content-left: 5.625rem;
+  --site-header-height-wide: var(--sp10);
+  --container-padding: var(--sp); /* Inline padding on .container elements. */
+
+  /* Breakpoints */
+  --xs: 0;
+  --sm: 576px;
+  --md: 768px;
+  --lg: 992px;
+  --xl: 1200px;
+  --xxl: 1400px;
+
+  /**
+   * Named Colors.
+   */
+  --color--mw-blue: #00053F; /* Dark blue */
+  --color--mw-light-blue: #18235C; /* Light blue */
+  --color--mw-gold: #9f7724; /* Dark gold */
+  --color--mw-light-gold: #cba534; /* Light gold */
+  --color--mw-white: #fcfcf7; /* White */
+}

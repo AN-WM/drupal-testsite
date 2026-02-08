@@ -1,0 +1,37 @@
+name: meesterwerk
+type: theme
+'base theme': false
+version: 1.0.0
+libraries:
+  - meesterwerk/base
+  - meesterwerk/messages
+  - core/normalize
+libraries-extend:
+  user/drupal.user:
+    - meesterwerk/user
+  core/drupal.dropbutton:
+    - meesterwerk/dropbutton
+  core/drupal.dialog:
+    - meesterwerk/dialog
+  file/drupal.file:
+    - meesterwerk/file
+  core/drupal.item-list:
+    - meesterwerk/item-list
+  core/drupal.progress:
+    - meesterwerk/progress
+  core/drupal.tablesort:
+    - meesterwerk/drupal.tablesort
+description: Based off Meesterwerk corporate identity
+core_version_requirement: ^11
+generator: 'starterkit_theme:11.3.2'
+# Region metadata.
+regions:
+  header: 'Header'
+  content: 'Content'
+  content_bottom: 'Content (bottom)'
+  primary_menu: 'Primary menu'
+  banner_top: 'Banner (top)'
+  banner_bottom: 'Banner (bottom)'
+  footer: 'Footer'
+  page_top: 'Page top'
+  page_bottom: 'Page bottom'

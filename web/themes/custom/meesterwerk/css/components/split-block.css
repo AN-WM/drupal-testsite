@@ -1,0 +1,30 @@
+.block-image-left, .block-image-right {
+    display: flex;
+    margin: 1rem 0;
+}
+
+.text, .image {
+    width: 50%;
+    padding: 1rem;
+}
+
+.image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image img {
+    max-width: 300px;
+    height: auto;
+    min-height: 350px;
+    width: auto;
+}
+
+.block-image-left .field--type-image, .block-image-right .field--type-image {
+    max-width: 300px;
+    max-height: 350px;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+}

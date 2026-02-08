@@ -1,0 +1,12 @@
+.block-block-content {
+    padding: 3rem 10rem;
+}
+
+.background-blue {
+    background-color: var(--color--mw-blue);
+    color: var(--color--mw-white);
+}
+
+.background-white {
+    background-color: var(--color--mw-white);
+}

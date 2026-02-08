@@ -1,0 +1,19 @@
+.contact-form {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--color--mw-white);
+    background-color: var(--color--mw-blue);
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-item {
+    display: flex;
+    justify-content: space-between;
+}

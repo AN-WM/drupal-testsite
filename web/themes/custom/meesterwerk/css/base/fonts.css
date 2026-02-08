@@ -1,0 +1,45 @@
+@font-face {
+  font-family: "Avenir Next";
+  src: url("../../fonts/AVENIRNEXTLTPROLIGHT.TTF") format("truetype");
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir Next";
+  src: url("../../fonts/AVENIRNEXTLTPROREGULAR.OTF") format("opentype");
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir Next";
+  src: url("../../fonts/AVENIRNEXTLTPRODEMI.OTF") format("opentype");
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir Next";
+  src: url("../../fonts/AVENIRNEXTLTPROBOLD.OTF") format("opentype");
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Adobe Song";
+  src: url("../../fonts/ADOBESONGSTD-LIGHT.OTF") format("opentype");
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
