@@ -1,0 +1,28 @@
+uuid: c775f9e5-5b65-46c7-b1c4-7f3ab65984ff
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:services:0b8c50cc-be42-4d80-a4a5-80dca5c068f8'
+  module:
+    - block_content
+    - system
+  theme:
+    - meesterwerk
+id: meesterwerk_events
+theme: meesterwerk
+region: content
+weight: -4
+provider: null
+plugin: 'block_content:0b8c50cc-be42-4d80-a4a5-80dca5c068f8'
+settings:
+  id: 'block_content:0b8c50cc-be42-4d80-a4a5-80dca5c068f8'
+  label: Events
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/\r\n/home"

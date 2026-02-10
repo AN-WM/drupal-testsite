@@ -1,0 +1,28 @@
+uuid: c0eb4595-27cc-4e2a-8993-a7b83868d414
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:services:f7bcea6a-bc06-41a5-bcdd-a3c652cbf52c'
+  module:
+    - block_content
+    - system
+  theme:
+    - meesterwerk
+id: meesterwerk_ceremoniemeester
+theme: meesterwerk
+region: content
+weight: -3
+provider: null
+plugin: 'block_content:f7bcea6a-bc06-41a5-bcdd-a3c652cbf52c'
+settings:
+  id: 'block_content:f7bcea6a-bc06-41a5-bcdd-a3c652cbf52c'
+  label: Ceremoniemeester
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/\r\n/home"

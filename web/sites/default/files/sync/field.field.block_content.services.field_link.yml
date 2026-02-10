@@ -1,0 +1,23 @@
+uuid: 4bb9d67d-34d3-4e87-a385-d84ff8dfdfb9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.services
+    - field.storage.block_content.field_link
+  module:
+    - link
+id: block_content.services.field_link
+field_name: field_link
+entity_type: block_content
+bundle: services
+label: Link
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 1
+field_type: link

@@ -1,0 +1,19 @@
+uuid: b2f6f42a-261d-42f1-8335-c55fdd9bd9ed
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.basic_contactform
+    - field.storage.contact_message.field_bericht
+id: contact_message.basic_contactform.field_bericht
+field_name: field_bericht
+entity_type: contact_message
+bundle: basic_contactform
+label: Bericht
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

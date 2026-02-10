@@ -1,0 +1,8 @@
+display:
+  default:
+    display_options:
+      title: "Wa's online"
+  who_s_online_block:
+    display_title: "Wa's online"
+    display_options:
+      block_description: "Wa's online"

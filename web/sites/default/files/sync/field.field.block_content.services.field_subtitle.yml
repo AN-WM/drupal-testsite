@@ -1,0 +1,19 @@
+uuid: 79c3da03-6ccf-42f1-aa90-c9e1b7de4b5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.services
+    - field.storage.block_content.field_subtitle
+id: block_content.services.field_subtitle
+field_name: field_subtitle
+entity_type: block_content
+bundle: services
+label: Subtitle
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

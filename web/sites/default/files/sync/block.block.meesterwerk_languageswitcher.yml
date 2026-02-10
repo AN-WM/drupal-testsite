@@ -1,0 +1,20 @@
+uuid: 132dac75-5415-40e9-acad-54e142d0c2d1
+langcode: en
+status: false
+dependencies:
+  module:
+    - language
+  theme:
+    - meesterwerk
+id: meesterwerk_languageswitcher
+theme: meesterwerk
+region: primary_menu
+weight: 0
+provider: null
+plugin: 'language_block:language_interface'
+settings:
+  id: 'language_block:language_interface'
+  label: 'Language switcher'
+  label_display: '0'
+  provider: language
+visibility: {  }

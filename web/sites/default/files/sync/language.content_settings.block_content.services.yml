@@ -1,0 +1,11 @@
+uuid: fb261876-3cab-436f-9296-0c337f84a457
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.services
+id: block_content.services
+target_entity_type_id: block_content
+target_bundle: services
+default_langcode: site_default
+language_alterable: false

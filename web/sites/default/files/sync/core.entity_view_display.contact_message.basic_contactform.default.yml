@@ -1,0 +1,45 @@
+uuid: 2d8f9130-053b-4bec-b8e2-cbfc780bb1c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.basic_contactform
+    - field.field.contact_message.basic_contactform.field_adres
+    - field.field.contact_message.basic_contactform.field_bericht
+    - field.field.contact_message.basic_contactform.field_email
+    - field.field.contact_message.basic_contactform.field_naam
+    - field.field.contact_message.basic_contactform.field_onderwerp
+    - field.field.contact_message.basic_contactform.field_telefoon
+  module:
+    - layout_builder
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: contact_message.basic_contactform.default
+targetEntityType: contact_message
+bundle: basic_contactform
+mode: default
+content:
+  field_bericht:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_onderwerp:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_adres: true
+  field_email: true
+  field_naam: true
+  field_telefoon: true
+  langcode: true
+  message: true

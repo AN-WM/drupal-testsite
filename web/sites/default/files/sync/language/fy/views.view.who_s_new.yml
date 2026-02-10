@@ -1,0 +1,10 @@
+label: 'Wa is der bykaam'
+display:
+  default:
+    display_options:
+      title: 'Wa is der bykaam'
+  block_1:
+    display_title: 'Wa is der bykaam'
+    display_options:
+      block_description: 'Wa is der bykaam'
+      block_category: Brûker

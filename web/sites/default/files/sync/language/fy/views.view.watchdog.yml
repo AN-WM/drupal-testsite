@@ -1,0 +1,10 @@
+display:
+  default:
+    display_options:
+      fields:
+        timestamp:
+          label: Datum
+        message:
+          label: Berjocht
+        name:
+          label: Brûker

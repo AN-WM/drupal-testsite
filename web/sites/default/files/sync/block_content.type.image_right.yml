@@ -1,0 +1,8 @@
+uuid: 2bcf0b47-1b86-47dd-a222-c224c2085f13
+langcode: en
+status: true
+dependencies: {  }
+id: image_right
+label: 'Image right'
+revision: false
+description: 'Block with image on right'

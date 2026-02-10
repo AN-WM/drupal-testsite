@@ -1,0 +1,20 @@
+uuid: 2040bbf1-b25b-4cdf-abf2-8c6c1f57af43
+langcode: en
+status: false
+dependencies:
+  theme:
+    - meesterwerk
+_core:
+  default_config_hash: Q9_2whdOj1YIomfvsIfopROW4FT_X5pY0DjdOiOaQ5U
+id: meesterwerk_primary_admin_actions
+theme: meesterwerk
+region: header
+weight: -5
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

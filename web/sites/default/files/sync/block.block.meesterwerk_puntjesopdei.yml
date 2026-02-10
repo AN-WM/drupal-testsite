@@ -1,0 +1,28 @@
+uuid: e3e377f6-e7f0-42d6-bb3e-476cb54a2f1e
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:image_left:2d4c27fd-f5df-4f6a-95f6-1424c8ef655b'
+  module:
+    - block_content
+    - system
+  theme:
+    - meesterwerk
+id: meesterwerk_puntjesopdei
+theme: meesterwerk
+region: content
+weight: -6
+provider: null
+plugin: 'block_content:2d4c27fd-f5df-4f6a-95f6-1424c8ef655b'
+settings:
+  id: 'block_content:2d4c27fd-f5df-4f6a-95f6-1424c8ef655b'
+  label: 'Puntjes op de i'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /weddingplanner

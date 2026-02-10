@@ -1,0 +1,22 @@
+uuid: b88d9bba-44e1-4950-afff-b0bb80be94f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_left
+    - field.storage.block_content.field_text
+  module:
+    - text
+id: block_content.image_left.field_text
+field_name: field_text
+entity_type: block_content
+bundle: image_left
+label: Text
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

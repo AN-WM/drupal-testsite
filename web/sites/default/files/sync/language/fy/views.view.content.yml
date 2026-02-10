@@ -1,0 +1,23 @@
+label: Ynhâld
+display:
+  default:
+    display_options:
+      title: Ynhâld
+      fields:
+        title:
+          label: Titel
+        langcode:
+          label: Taal
+      filters:
+        title:
+          expose:
+            label: Titel
+        langcode:
+          expose:
+            label: Taal
+  page_1:
+    display_options:
+      menu:
+        title: Ynhâld
+      tab_options:
+        title: Ynhâld

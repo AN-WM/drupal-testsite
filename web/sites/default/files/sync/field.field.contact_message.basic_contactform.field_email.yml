@@ -1,0 +1,19 @@
+uuid: 4fe7e2d0-45bf-438f-8d44-8ad6de464b20
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.basic_contactform
+    - field.storage.contact_message.field_email
+id: contact_message.basic_contactform.field_email
+field_name: field_email
+entity_type: contact_message
+bundle: basic_contactform
+label: Email
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: email

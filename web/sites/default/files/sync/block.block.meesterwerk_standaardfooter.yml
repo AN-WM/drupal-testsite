@@ -1,0 +1,23 @@
+uuid: a7c75997-c322-4bf6-b7d7-fb7d248fc60a
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:footer_block:e6c22f67-8b4e-4ced-b6fd-fffcaa2a3c62'
+  module:
+    - block_content
+  theme:
+    - meesterwerk
+id: meesterwerk_standaardfooter
+theme: meesterwerk
+region: footer
+weight: 0
+provider: null
+plugin: 'block_content:e6c22f67-8b4e-4ced-b6fd-fffcaa2a3c62'
+settings:
+  id: 'block_content:e6c22f67-8b4e-4ced-b6fd-fffcaa2a3c62'
+  label: 'Standaard footer'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

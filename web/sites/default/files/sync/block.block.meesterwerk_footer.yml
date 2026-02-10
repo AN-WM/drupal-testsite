@@ -1,0 +1,25 @@
+uuid: 8dfdd945-b83e-4734-9463-a37af53e53a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer
+  module:
+    - system
+  theme:
+    - meesterwerk
+id: meesterwerk_footer
+theme: meesterwerk
+region: footer
+weight: 0
+provider: null
+plugin: 'system_menu_block:footer'
+settings:
+  id: 'system_menu_block:footer'
+  label: Footer
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }

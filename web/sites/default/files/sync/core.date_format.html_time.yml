@@ -1,0 +1,10 @@
+uuid: 4a0a6365-18a4-4467-9ce8-11eb7c5b6c10
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: M7yqicYkU36hRy5p9drAaGBBihhUD1OyujFrAaQ93ZE
+id: html_time
+label: 'HTML Time'
+locked: true
+pattern: 'H:i:s'

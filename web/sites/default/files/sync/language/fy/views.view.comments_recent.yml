@@ -1,0 +1,8 @@
+label: 'Resinte reaksjes'
+display:
+  default:
+    display_options:
+      title: 'Resinte reaksjes'
+  block_1:
+    display_options:
+      block_description: 'Resinte reaksjes'

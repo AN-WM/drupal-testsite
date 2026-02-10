@@ -1,0 +1,54 @@
+uuid: ecffd589-7209-42c6-85a0-f36b0b6aecf1
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_left
+    - field.field.block_content.image_left.field_image
+    - field.field.block_content.image_left.field_subtitle
+    - field.field.block_content.image_left.field_text
+    - field.field.block_content.image_left.field_title
+  module:
+    - image
+    - text
+id: block_content.image_left.default
+targetEntityType: block_content
+bundle: image_left
+mode: default
+content:
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_subtitle:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

@@ -1,0 +1,6 @@
+label: 'Resinte ynhâld'
+display:
+  default:
+    display_options:
+      title: 'Resinte ynhâld'
+      use_more_text: Mear

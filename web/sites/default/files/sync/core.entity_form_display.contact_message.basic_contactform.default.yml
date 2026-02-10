@@ -1,0 +1,73 @@
+uuid: 7719f7d0-8d6d-44d6-9274-61e5fcb597b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.basic_contactform
+    - field.field.contact_message.basic_contactform.field_adres
+    - field.field.contact_message.basic_contactform.field_bericht
+    - field.field.contact_message.basic_contactform.field_email
+    - field.field.contact_message.basic_contactform.field_naam
+    - field.field.contact_message.basic_contactform.field_onderwerp
+    - field.field.contact_message.basic_contactform.field_telefoon
+id: contact_message.basic_contactform.default
+targetEntityType: contact_message
+bundle: basic_contactform
+mode: default
+content:
+  field_adres:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_bericht:
+    type: string_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 12
+      placeholder: ''
+    third_party_settings: {  }
+  field_email:
+    type: email_default
+    weight: 2
+    region: content
+    settings:
+      placeholder: ''
+      size: 60
+    third_party_settings: {  }
+  field_naam:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_onderwerp:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_telefoon:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  copy: true
+  langcode: true
+  mail: true
+  message: true
+  name: true
+  preview: true
+  subject: true

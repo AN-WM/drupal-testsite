@@ -1,0 +1,12 @@
+uuid: d987ce78-e344-4977-a996-e53e3d72bec9
+langcode: en
+status: true
+dependencies: {  }
+id: basic_contactform
+label: 'Contact us'
+recipients:
+  - info@meesterwerk.frl
+reply: ''
+weight: 0
+message: 'Dank je voor je bericht, ik zal zo spoedig mogelijk reageren'
+redirect: ''

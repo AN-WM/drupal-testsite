@@ -1,0 +1,22 @@
+uuid: fed474e0-1f29-48fe-b215-cd99fbca7faf
+langcode: en
+status: false
+dependencies:
+  module:
+    - help
+  theme:
+    - meesterwerk
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: meesterwerk_help
+theme: meesterwerk
+region: header
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

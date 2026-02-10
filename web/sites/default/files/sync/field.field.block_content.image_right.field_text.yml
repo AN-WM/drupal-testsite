@@ -1,0 +1,22 @@
+uuid: 68c2c596-5a73-422d-b194-cbd853ef1124
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_right
+    - field.storage.block_content.field_text
+  module:
+    - text
+id: block_content.image_right.field_text
+field_name: field_text
+entity_type: block_content
+bundle: image_right
+label: Text
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

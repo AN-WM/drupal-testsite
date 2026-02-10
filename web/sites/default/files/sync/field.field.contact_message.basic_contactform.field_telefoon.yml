@@ -1,0 +1,19 @@
+uuid: 4d792674-9f7d-4679-a9f8-3b2038f13bd6
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.basic_contactform
+    - field.storage.contact_message.field_telefoon
+id: contact_message.basic_contactform.field_telefoon
+field_name: field_telefoon
+entity_type: contact_message
+bundle: basic_contactform
+label: Telefoon
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,28 @@
+uuid: 66d83615-c1e5-48a1-b228-1e33846526b2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:services:f18580df-c701-40bb-a659-47bc9a990c68'
+  module:
+    - block_content
+    - system
+  theme:
+    - meesterwerk
+id: meesterwerk_weddingplanner
+theme: meesterwerk
+region: content
+weight: -5
+provider: null
+plugin: 'block_content:f18580df-c701-40bb-a659-47bc9a990c68'
+settings:
+  id: 'block_content:f18580df-c701-40bb-a659-47bc9a990c68'
+  label: Weddingplanner
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/\r\n/home"

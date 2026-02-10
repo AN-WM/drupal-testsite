@@ -1,0 +1,28 @@
+uuid: 64f0ec77-cb33-4a61-949f-c070d2a64014
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:image_right:1bb88f5c-103b-4ddb-8d46-270d705460f8'
+  module:
+    - block_content
+    - system
+  theme:
+    - meesterwerk
+id: meesterwerk_vliegendekeep
+theme: meesterwerk
+region: content
+weight: -7
+provider: null
+plugin: 'block_content:1bb88f5c-103b-4ddb-8d46-270d705460f8'
+settings:
+  id: 'block_content:1bb88f5c-103b-4ddb-8d46-270d705460f8'
+  label: 'Vliegende keep'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /weddingplanner

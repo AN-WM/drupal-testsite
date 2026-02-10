@@ -1,0 +1,11 @@
+uuid: 0b6af3bc-bea2-4187-9065-5550c0aea0f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.image_left
+id: block_content.image_left
+target_entity_type_id: block_content
+target_bundle: image_left
+default_langcode: site_default
+language_alterable: false

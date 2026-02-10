@@ -1,0 +1,39 @@
+label: Reaksjes
+display:
+  default:
+    display_options:
+      title: Reaksjes
+      fields:
+        subject:
+          label: Underwerp
+      pager:
+        options:
+          tags:
+            next: 'folgjende ›'
+            previous: '‹ foarige'
+            first: '« earste'
+            last: 'lêste »'
+      filters:
+        subject:
+          expose:
+            label: Underwerp
+        langcode:
+          expose:
+            label: Taal
+      use_more_text: mear
+  page_published:
+    display_options:
+      menu:
+        title: Reaksjes
+  page_unapproved:
+    display_options:
+      fields:
+        subject:
+          label: Underwerp
+      filters:
+        subject:
+          expose:
+            label: Underwerp
+        langcode:
+          expose:
+            label: Taal

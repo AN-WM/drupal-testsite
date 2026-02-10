@@ -1,0 +1,8 @@
+uuid: 1992cc8b-a00b-440b-b014-fc09315eb8f3
+langcode: en
+status: true
+dependencies: {  }
+id: footer_block
+label: 'Footer block'
+revision: false
+description: 'Block to use as footer'

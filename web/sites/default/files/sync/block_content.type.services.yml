@@ -1,0 +1,8 @@
+uuid: 3d7922da-d2bd-4948-bd94-233fe797af77
+langcode: en
+status: true
+dependencies: {  }
+id: services
+label: Services
+revision: false
+description: 'Block displaying different optional services'

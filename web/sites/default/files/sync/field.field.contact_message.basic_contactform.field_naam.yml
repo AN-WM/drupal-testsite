@@ -1,0 +1,19 @@
+uuid: 0154b92e-7e91-4c99-8e5b-95733c238540
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.basic_contactform
+    - field.storage.contact_message.field_naam
+id: contact_message.basic_contactform.field_naam
+field_name: field_naam
+entity_type: contact_message
+bundle: basic_contactform
+label: Naam
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

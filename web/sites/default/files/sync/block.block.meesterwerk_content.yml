@@ -1,0 +1,22 @@
+uuid: 7ae8ac15-bb8d-41c9-9cb8-8df164dcfdfc
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - meesterwerk
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: meesterwerk_content
+theme: meesterwerk
+region: content
+weight: -9
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

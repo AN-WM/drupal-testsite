@@ -1,0 +1,22 @@
+display:
+  default:
+    display_options:
+      fields:
+        name:
+          label: Brûkersnamme
+        status:
+          settings:
+            format_custom_true: Aktyf
+        created:
+          label: 'Lid sint'
+      filters:
+        status:
+          group_info:
+            group_items:
+              1:
+                title: Aktyf
+      use_more_text: mear
+  page_1:
+    display_options:
+      menu:
+        title: List

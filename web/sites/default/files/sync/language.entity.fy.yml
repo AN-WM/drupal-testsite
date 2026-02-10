@@ -1,0 +1,9 @@
+uuid: 4fcc08a0-8368-4ef4-afc0-a05dd93c702f
+langcode: en
+status: true
+dependencies: {  }
+id: fy
+label: 'Frisian, Western'
+direction: ltr
+weight: 2
+locked: false

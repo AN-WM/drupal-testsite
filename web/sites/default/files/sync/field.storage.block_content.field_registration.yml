@@ -1,0 +1,20 @@
+uuid: 9a6fa4b4-a0b8-4708-aa74-599e96f43e5c
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - text
+id: block_content.field_registration
+field_name: field_registration
+entity_type: block_content
+type: text
+settings:
+  max_length: 255
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

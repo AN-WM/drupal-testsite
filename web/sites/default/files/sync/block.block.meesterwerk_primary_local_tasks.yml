@@ -1,0 +1,22 @@
+uuid: 8a84f2ee-2253-4600-9f71-1485160714ca
+langcode: en
+status: false
+dependencies:
+  theme:
+    - meesterwerk
+_core:
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: meesterwerk_primary_local_tasks
+theme: meesterwerk
+region: header
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }
